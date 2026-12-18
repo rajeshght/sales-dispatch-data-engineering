@@ -1,0 +1,5 @@
+weighment_id,movement_id,gross_weight_kg,tare_weight_kg
+801,501,35000,10000
+802,502,32000,12000
+803,503,30000,10000
+804,504,28000,10000

@@ -1,0 +1,5 @@
+order_id,customer_id,order_date,product_name,ordered_quantity_kg,order_status
+1001,1,2026-12-01,Urea,25000,Completed
+1002,2,2026-12-02,DAP,20000,Completed
+1003,3,2026-12-03,Urea,30000,In Progress
+1004,4,2026-12-04,Complex Fertilizer,18000,Completed
